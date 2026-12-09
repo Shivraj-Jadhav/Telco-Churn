@@ -36,3 +36,6 @@ gx/uncommitted/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Runtime logs
+logs/
