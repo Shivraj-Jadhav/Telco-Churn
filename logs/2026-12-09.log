@@ -1,0 +1,170 @@
+2026-12-09 12:40:03,217 | src.serving.inference | INFO | Inference started
+2026-12-09 12:40:03,335 | src.serving.inference | INFO | Failed to load model from /app/model: No such file or directory: '\app\model'
+2026-12-09 12:40:15,005 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\488176371891087662\e1f6b9ffcdde4d25ad25faa64a0bcd01\artifacts\model
+2026-12-09 17:02:32,834 | src.serving.inference | INFO | Inference started
+2026-12-09 17:02:32,938 | src.serving.inference | INFO | Failed to load model from /app/model: No such file or directory: '\app\model'
+2026-12-09 17:07:35,360 | src.serving.inference | INFO | Inference started
+2026-12-09 17:07:35,444 | src.serving.inference | INFO | Failed to load model from /app/model: No such file or directory: '\app\model'
+2026-12-09 17:07:42,075 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\488176371891087662\e1f6b9ffcdde4d25ad25faa64a0bcd01\artifacts\model
+2026-12-09 17:12:49,552 | src.serving.inference | INFO | Inference started
+2026-12-09 17:12:49,631 | src.serving.inference | INFO | Failed to load model from \src\serving\model: Invalid path
+2026-12-09 17:12:54,716 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\488176371891087662\e1f6b9ffcdde4d25ad25faa64a0bcd01\artifacts\model
+2026-12-09 17:24:56,865 | src.serving.inference | INFO | Inference started
+2026-12-09 17:24:56,945 | src.serving.inference | INFO | Failed to load model from \src\serving\model: Invalid path
+2026-12-09 17:25:02,787 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\488176371891087662\e1f6b9ffcdde4d25ad25faa64a0bcd01\artifacts\model
+2026-12-09 17:28:32,067 | __main__ | INFO | Inference started
+2026-12-09 17:28:32,070 | src.data.load_data | INFO | Data ingestion started
+2026-12-09 17:28:32,070 | src.data.preprocess | INFO | Data Preprocessing started
+2026-12-09 17:28:32,070 | src.features.build_features | INFO | Feature Building started
+2026-12-09 17:28:48,107 | src.data.load_data | INFO | Loading data from: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+2026-12-09 17:28:48,107 | src.data.load_data | INFO | File found. Reading CSV....
+2026-12-09 17:28:48,162 | src.data.load_data | INFO | Successfully loaded dataset with shape: (7043, 21)
+2026-12-09 17:28:48,162 | src.utils.validate_data | INFO | Starting data validation with Great Expectations...
+2026-12-09 17:33:16,038 | __main__ | INFO | Inference started
+2026-12-09 17:33:16,044 | src.data.load_data | INFO | Data ingestion started
+2026-12-09 17:33:16,046 | src.data.preprocess | INFO | Data Preprocessing started
+2026-12-09 17:33:16,049 | src.features.build_features | INFO | Feature Building started
+2026-12-09 17:33:20,046 | src.data.load_data | INFO | Loading data from: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+2026-12-09 17:33:20,046 | src.data.load_data | INFO | File found. Reading CSV....
+2026-12-09 17:33:20,078 | src.data.load_data | INFO | Successfully loaded dataset with shape: (7043, 21)
+2026-12-09 17:33:20,092 | src.utils.validate_data | INFO | Starting data validation with Great Expectations...
+2026-12-09 17:33:47,208 | __main__ | INFO | Inference started
+2026-12-09 17:33:47,208 | src.data.load_data | INFO | Data ingestion started
+2026-12-09 17:33:47,208 | src.data.preprocess | INFO | Data Preprocessing started
+2026-12-09 17:33:47,208 | src.features.build_features | INFO | Feature Building started
+2026-12-09 17:33:50,379 | __main__ | INFO | Loading data...
+2026-12-09 17:33:50,379 | src.data.load_data | INFO | Loading data from: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+2026-12-09 17:33:50,379 | src.data.load_data | INFO | File found. Reading CSV....
+2026-12-09 17:33:50,404 | src.data.load_data | INFO | Successfully loaded dataset with shape: (7043, 21)
+2026-12-09 17:33:50,404 | __main__ | INFO | Data loaded: 7043 rows, 21 columns
+2026-12-09 17:33:50,404 | __main__ | INFO | Validating data quality with Great Expectations...
+2026-12-09 17:33:50,404 | src.utils.validate_data | INFO | Starting data validation with Great Expectations...
+2026-12-09 17:53:26,554 | __main__ | INFO | Inference started
+2026-12-09 17:53:26,570 | src.data.load_data | INFO | Data ingestion started
+2026-12-09 17:53:26,570 | src.data.preprocess | INFO | Data Preprocessing started
+2026-12-09 17:53:26,570 | src.features.build_features | INFO | Feature Building started
+2026-12-09 17:53:31,034 | __main__ | INFO | Loading data...
+2026-12-09 17:53:31,034 | src.data.load_data | INFO | Loading data from: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+2026-12-09 17:53:31,034 | src.data.load_data | INFO | File found. Reading CSV....
+2026-12-09 17:53:31,072 | src.data.load_data | INFO | Successfully loaded dataset with shape: (7043, 21)
+2026-12-09 17:53:31,072 | __main__ | INFO | Data loaded: 7043 rows, 21 columns
+2026-12-09 17:53:31,072 | __main__ | INFO | Validating data quality with Great Expectations...
+2026-12-09 17:53:31,072 | src.utils.validate_data | INFO | Starting data validation with Great Expectations...
+2026-12-09 17:55:12,976 | __main__ | INFO | Inference started
+2026-12-09 17:55:12,992 | src.data.load_data | INFO | Data ingestion started
+2026-12-09 17:55:12,995 | src.data.preprocess | INFO | Data Preprocessing started
+2026-12-09 17:55:12,997 | src.features.build_features | INFO | Feature Building started
+2026-12-09 17:55:18,213 | __main__ | INFO | Loading data...
+2026-12-09 17:55:18,213 | src.data.load_data | INFO | Loading data from: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+2026-12-09 17:55:18,213 | src.data.load_data | INFO | File found. Reading CSV....
+2026-12-09 17:55:18,245 | src.data.load_data | INFO | Successfully loaded dataset with shape: (7043, 21)
+2026-12-09 17:55:18,245 | __main__ | INFO | Data loaded: 7043 rows, 21 columns
+2026-12-09 17:55:18,245 | __main__ | INFO | Validating data quality with Great Expectations...
+2026-12-09 17:55:19,134 | __main__ | INFO | Data validation passed. Logged to MLflow.
+2026-12-09 17:55:19,134 | __main__ | INFO | Preprocessing data...
+2026-12-09 17:55:19,209 | __main__ | INFO | Processed dataset saved to C:\Users\jadha\Desktop\Projects\Telco Customer Churn\data\processed\telco_churn_processed.csv | Shape: (7043, 20)
+2026-12-09 17:55:19,209 | __main__ | INFO | Building features...
+2026-12-09 17:55:19,210 | src.features.build_features | INFO | Starting feature engineering on 20 columns...
+2026-12-09 17:55:19,212 | src.features.build_features | INFO | Found 15 categorical and 5 numeric columns
+2026-12-09 17:55:19,236 | src.features.build_features | INFO | Binary features: 5 | Multi-category features: 10
+2026-12-09 17:55:19,236 | src.features.build_features | INFO | Binary: ['gender', 'Partner', 'Dependents', 'PhoneService', 'PaperlessBilling']
+2026-12-09 17:55:19,236 | src.features.build_features | INFO | Multi-category: ['MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract', 'PaymentMethod']
+2026-12-09 17:55:19,238 | src.features.build_features | INFO | gender: object -> binary (0/1)
+2026-12-09 17:55:19,241 | src.features.build_features | INFO | Partner: object -> binary (0/1)
+2026-12-09 17:55:19,244 | src.features.build_features | INFO | Dependents: object -> binary (0/1)
+2026-12-09 17:55:19,246 | src.features.build_features | INFO | PhoneService: object -> binary (0/1)
+2026-12-09 17:55:19,248 | src.features.build_features | INFO | PaperlessBilling: object -> binary (0/1)
+2026-12-09 17:55:19,249 | src.features.build_features | INFO | Applying one-hot encoding to {len(multi_cols)} multi-category columns...
+2026-12-09 17:55:19,258 | src.features.build_features | INFO | Created {new_features} new features from {len(multi_cols)} categorical columns
+2026-12-09 17:55:19,258 | src.features.build_features | INFO | Feature engineering complete: {df.shape[1]} final features
+2026-12-09 17:55:19,269 | __main__ | INFO | Feature engineering completed: 31 features
+2026-12-09 17:55:19,315 | __main__ | INFO | Saved 30 feature columns for serving consistency
+2026-12-09 17:55:19,315 | __main__ | INFO | Splitting data...
+2026-12-09 17:55:19,326 | __main__ | INFO | Train: 5634 samples | Test: 1409 samples
+2026-12-09 17:55:19,326 | __main__ | INFO | Class imbalance ratio: 2.77 (applied to positive class)
+2026-12-09 17:55:19,326 | __main__ | INFO | Training XGBoost model...
+2026-12-09 17:55:19,739 | __main__ | INFO | Model trained in 0.41 seconds
+2026-12-09 17:55:19,740 | __main__ | INFO | Evaluating model performance...
+2026-12-09 17:55:19,811 | __main__ | INFO | Model Performance:
+2026-12-09 17:55:19,811 | __main__ | INFO | Precision: 0.481 | Recall: 0.824
+2026-12-09 17:55:19,811 | __main__ | INFO | F1 Score: 0.607 | ROC AUC: 0.835
+2026-12-09 17:55:19,811 | __main__ | INFO | Saving model to MLflow...
+2026-12-09 17:55:30,356 | __main__ | INFO | Model saved to MLflow for serving pipeline
+2026-12-09 17:55:30,356 | __main__ | INFO | Performance Summary:
+2026-12-09 17:55:30,356 | __main__ | INFO | Training time: 0.41s
+2026-12-09 17:55:30,356 | __main__ | INFO | Inference time: 0.0202s
+2026-12-09 17:55:30,356 | __main__ | INFO | Samples per second: 69720
+2026-12-09 17:55:30,356 | __main__ | INFO | Detailed Classification Report:
+2026-12-09 17:55:30,366 | __main__ | INFO |               precision    recall  f1-score   support
+
+           0      0.914     0.679     0.779      1035
+           1      0.481     0.824     0.607       374
+
+    accuracy                          0.718      1409
+   macro avg      0.698     0.751     0.693      1409
+weighted avg      0.799     0.718     0.734      1409
+
+2026-12-09 17:59:36,323 | src.serving.inference | INFO | Inference started
+2026-12-09 17:59:36,587 | src.serving.inference | INFO | Failed to load model from \src\serving\model: Invalid path
+2026-12-09 17:59:45,037 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\624954438587186937\08d023b66a40468ba635fed7e55d5c4f\artifacts\model
+2026-12-09 18:02:38,324 | src.serving.inference | INFO | Inference started
+2026-12-09 18:02:38,464 | src.serving.inference | INFO | Failed to load model from \src\serving\model: Invalid path
+2026-12-09 18:02:43,942 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\624954438587186937\08d023b66a40468ba635fed7e55d5c4f\artifacts\model
+2026-12-09 18:05:57,001 | __main__ | INFO | Inference started
+2026-12-09 18:05:57,011 | src.data.load_data | INFO | Data ingestion started
+2026-12-09 18:05:57,015 | src.data.preprocess | INFO | Data Preprocessing started
+2026-12-09 18:05:57,020 | src.features.build_features | INFO | Feature Building started
+2026-12-09 18:06:08,591 | __main__ | INFO | Loading data...
+2026-12-09 18:06:08,591 | src.data.load_data | INFO | Loading data from: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+2026-12-09 18:06:08,591 | src.data.load_data | INFO | File found. Reading CSV....
+2026-12-09 18:06:08,639 | src.data.load_data | INFO | Successfully loaded dataset with shape: (7043, 21)
+2026-12-09 18:06:08,655 | __main__ | INFO | Data loaded: 7043 rows, 21 columns
+2026-12-09 18:06:08,655 | __main__ | INFO | Validating data quality with Great Expectations...
+2026-12-09 18:06:09,811 | __main__ | INFO | Data validation passed. Logged to MLflow.
+2026-12-09 18:06:09,811 | __main__ | INFO | Preprocessing data...
+2026-12-09 18:06:09,894 | __main__ | INFO | Processed dataset saved to C:\Users\jadha\Desktop\Projects\Telco Customer Churn\data\processed\telco_churn_processed.csv | Shape: (7043, 20)
+2026-12-09 18:06:09,894 | __main__ | INFO | Building features...
+2026-12-09 18:06:09,894 | src.features.build_features | INFO | Starting feature engineering on 20 columns...
+2026-12-09 18:06:09,894 | src.features.build_features | INFO | Found 15 categorical and 5 numeric columns
+2026-12-09 18:06:09,946 | src.features.build_features | INFO | Binary features: 5 | Multi-category features: 10
+2026-12-09 18:06:09,947 | src.features.build_features | INFO | Binary: ['gender', 'Partner', 'Dependents', 'PhoneService', 'PaperlessBilling']
+2026-12-09 18:06:09,947 | src.features.build_features | INFO | Multi-category: ['MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract', 'PaymentMethod']
+2026-12-09 18:06:09,952 | src.features.build_features | INFO | gender: object -> binary (0/1)
+2026-12-09 18:06:09,956 | src.features.build_features | INFO | Partner: object -> binary (0/1)
+2026-12-09 18:06:09,961 | src.features.build_features | INFO | Dependents: object -> binary (0/1)
+2026-12-09 18:06:09,964 | src.features.build_features | INFO | PhoneService: object -> binary (0/1)
+2026-12-09 18:06:09,970 | src.features.build_features | INFO | PaperlessBilling: object -> binary (0/1)
+2026-12-09 18:06:09,970 | src.features.build_features | INFO | Applying one-hot encoding to {len(multi_cols)} multi-category columns...
+2026-12-09 18:06:09,994 | src.features.build_features | INFO | Created {new_features} new features from {len(multi_cols)} categorical columns
+2026-12-09 18:06:09,994 | src.features.build_features | INFO | Feature engineering complete: {df.shape[1]} final features
+2026-12-09 18:06:10,011 | __main__ | INFO | Feature engineering completed: 31 features
+2026-12-09 18:06:10,053 | __main__ | INFO | Saved 30 feature columns for serving consistency
+2026-12-09 18:06:10,053 | __main__ | INFO | Splitting data...
+2026-12-09 18:06:10,076 | __main__ | INFO | Train: 5634 samples | Test: 1409 samples
+2026-12-09 18:06:10,076 | __main__ | INFO | Class imbalance ratio: 2.77 (applied to positive class)
+2026-12-09 18:06:10,078 | __main__ | INFO | Training XGBoost model...
+2026-12-09 18:06:10,880 | __main__ | INFO | Model trained in 0.80 seconds
+2026-12-09 18:06:10,880 | __main__ | INFO | Evaluating model performance...
+2026-12-09 18:06:11,052 | __main__ | INFO | Model Performance:
+2026-12-09 18:06:11,052 | __main__ | INFO | Precision: 0.481 | Recall: 0.824
+2026-12-09 18:06:11,052 | __main__ | INFO | F1 Score: 0.607 | ROC AUC: 0.835
+2026-12-09 18:06:11,052 | __main__ | INFO | Saving model to MLflow...
+2026-12-09 18:06:28,138 | __main__ | INFO | Model saved to MLflow for serving pipeline
+2026-12-09 18:06:28,138 | __main__ | INFO | Performance Summary:
+2026-12-09 18:06:28,138 | __main__ | INFO | Training time: 0.80s
+2026-12-09 18:06:28,138 | __main__ | INFO | Inference time: 0.1237s
+2026-12-09 18:06:28,138 | __main__ | INFO | Samples per second: 11386
+2026-12-09 18:06:28,138 | __main__ | INFO | Detailed Classification Report:
+2026-12-09 18:06:28,147 | __main__ | INFO |               precision    recall  f1-score   support
+
+           0      0.914     0.679     0.779      1035
+           1      0.481     0.824     0.607       374
+
+    accuracy                          0.718      1409
+   macro avg      0.698     0.751     0.693      1409
+weighted avg      0.799     0.718     0.734      1409
+
+2026-12-09 18:07:24,067 | src.serving.inference | INFO | Inference started
+2026-12-09 18:07:24,185 | src.serving.inference | INFO | Failed to load model from src/serving/model: Could not find a registered artifact repository for: c:. Currently registered schemes are: ['', 'file', 's3', 'r2', 'gs', 'wasbs', 'ftp', 'sftp', 'dbfs', 'hdfs', 'viewfs', 'runs', 'models', 'http', 'https', 'mlflow-artifacts', 'abfss']
+2026-12-09 18:07:27,486 | src.serving.inference | INFO | Fallback: loaded model from ./mlruns\624954438587186937\ca9c08462d92444b8ca8e084f4a5bb38\artifacts\model
+2026-12-09 18:07:27,502 | src.serving.inference | INFO | Loaded 30 feature columns from training
